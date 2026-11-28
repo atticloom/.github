@@ -16,7 +16,7 @@ AtticLoom is a small studio started by [James M. Vu](https://github.com/vuminhho
 | **[Finance](https://finance.atticloom.com)** | Plan your money month by month, offline, with Vietnamese tax and insurance worked out | Invite |
 | **[Plan](https://plan.atticloom.com)** | Plan each day around a few fixed points, synced in real time | Invite |
 | **[Chat](https://chat.atticloom.com)** | Messages only the people in the conversation can read (end-to-end encrypted) | Invite |
-| **[Nhặt Câu](https://quote.atticloom.com)** | Write what's on your mind, get back one real, sourced quote (Vietnamese) | Invite |
+| **[Quote Picker](https://quote.atticloom.com)** | Write what's on your mind, get back one real, sourced quote (Vietnamese) | Invite |
 | **[News](https://news.atticloom.com)** | See which Vietnamese news stories are growing, and why | Open |
 
 Ask for an invite at [atticloom.com/contact](https://atticloom.com/contact) · [Status](https://status.atticloom.com) · [Changelog](https://atticloom.com/changelog) · [hello@atticloom.com](mailto:hello@atticloom.com)
